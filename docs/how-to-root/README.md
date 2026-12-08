@@ -160,13 +160,14 @@ If you have run the command correctly, your device's screen will confirm that yo
 
   - Open root manager
 
+**Note:** If you are on Android 17 or a newer custom ROM and want to root with KernelSU or its forks, you have to use the **ksupatcher** app. Patching the boot image directly or installing to the inactive slot after an OTA update via KSU Manager will not work because the kernel is no longer GKI.
+  - [**ksupatcher Download Link**](https://github.com/kjdev16/ksupatcher/releases)
+
   - Click on install button/patch button
 
   - Select boot image which you have just copied
 
   - Click and Start patching
-
-  - If you are patching via kernel based root mangaer like kernelSU, kernelSU Next etc. It will ask for kernel version then choose `android-12 5.10`.
 
   - After patching boot image, Go to `Download/` folder and copy the patched boot image to your PC.
 
